@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv*/
+__pycache__/
+*.py[cod]
+runs/
+*.log
+.pytest_cache/
+.idea/
+.vscode/
+*.local.md
