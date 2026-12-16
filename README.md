@@ -2,36 +2,13 @@
 
 个人学习仓库，跟随 Datawhale 的 [How-Agentic](https://github.com/datawhalechina/how-agentic) 阅读、调试和实现智能体。
 
-## Chapter 01 · 旅行助手
+## 学习导航
 
-[中文注释](chapter01/travel_assistant/main_zh.py) · [English comments](chapter01/travel_assistant/main_en.py) · [教程](https://datawhalechina.github.io/how-agentic/zh/#chapter01)
+| 章节 | 笔记 | 实验 |
+| --- | --- | --- |
+| [01 · 认识智能体](chapter01/README.md) | [学习笔记](chapter01/notes/study_notes.md) · [PDF](chapter01/notes/study_notes.pdf) · [源码复习](chapter01/notes/review_notes.md) | [旅行助手基线](chapter01/experiments/01-baseline/README.md) |
 
-两份脚本可以分别运行。
-
-
-
-## 本地运行
-
-在仓库根目录打开 PowerShell，使用 Python 3.13 和 uv。首次准备环境时执行以下命令。
-
-```powershell
-Set-Location chapter01
-uv sync --locked
-if (-not (Test-Path .env)) { Copy-Item .env.example .env }
-```
-
-在本地填写 .env 的四项设置。然后任选一条命令。每次运行都会请求模型和 Tavily。
-
-```powershell
-uv run --locked python -X utf8 travel_assistant/main_zh.py
-uv run --locked python -X utf8 travel_assistant/main_en.py
-```
-
-两版共享 documents 和本地配置。运行记录写到 travel_assistant/runs 下的独立目录。
-
-## 后续章节
-
-每章单独管理环境。按需添加 notes/ 存放复盘与流程图，experiments/ 记录单变量实验，implementations/ 保存独立实现。带注释的教程代码与个人实现分开维护。
+第一章用杭州两日游任务跟踪一次完整的 Agent 运行。可以直接阅读[消息轨迹](chapter01/experiments/01-baseline/messages.json)，也可以按[环境配置](chapter01/README.md#setup)在本地运行。
 
 ## 来源与许可
 
