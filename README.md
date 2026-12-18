@@ -7,9 +7,20 @@
 | 章节 | 笔记 | 实验 |
 | --- | --- | --- |
 | [01 · 认识智能体](chapter01/README.md) | [学习笔记](chapter01/notes/study_notes.md) · [PDF](chapter01/notes/study_notes.pdf) · [源码复习](chapter01/notes/review_notes.md) | [旅行助手基线](chapter01/experiments/01-baseline/README.md) |
+| [02 · 工具与执行](chapter02/notes/) | [学习笔记](chapter02/notes/study_notes.md) · [PDF](chapter02/notes/study_notes.pdf) · [源码阅读清单](chapter02/notes/source_reading_checklist.md) · [PDF](chapter02/notes/source_reading_checklist.pdf)| - |
+
+
 
 第一章用杭州两日游任务跟踪一次完整的 Agent 运行。可以直接阅读[消息轨迹](chapter01/experiments/01-baseline/messages.json)，也可以按[环境配置](chapter01/README.md#setup)在本地运行。
 
+第二章在第一章旅行助手的基础上，学习工具登记、参数校验、执行反馈与异常恢复，以及 MCP、Agent Skills 和工具按需加载。可以先查看[源码流程图](chapter02/notes/images/00-travel_assistant.svg)，再结合源码阅读清单学习。
+
+
 ## 来源与许可
 
-本章改编自 Datawhale [How-Agentic 第一章](https://github.com/datawhalechina/how-agentic/tree/6758e42c9626fab922af1c80dcf7efc1f2004adf/code/chapter01)。将原脚本分为两份，重写中英文学习注释，保留原始执行逻辑、示例资料与环境文件。改编内容沿用 [CC BY-NC-SA 4.0](LICENSE)。第三方依赖各自遵循其原许可。
+学习材料与示例代码来自 Datawhale [How-Agentic](https://github.com/datawhalechina/how-agentic)。
+
+- [第一章 · 认识智能体](https://github.com/datawhalechina/how-agentic/tree/6758e42c9626fab922af1c80dcf7efc1f2004adf/code/chapter01)：将原脚本分为两份，重写中英文学习注释，保留原始执行逻辑、示例资料与环境文件。
+- [第二章 · 工具与执行](https://github.com/datawhalechina/how-agentic/tree/6758e42c9626fab922af1c80dcf7efc1f2004adf/code/chapter02)：整理章节学习笔记、源码阅读清单及个人理解。
+
+改编内容沿用 [CC BY-NC-SA 4.0](LICENSE)。第三方依赖各自遵循其原许可。
