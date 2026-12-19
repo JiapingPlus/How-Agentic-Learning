@@ -1,0 +1,82 @@
+{
+  "invalid_parameters": {
+    "ok": false,
+    "error": "工具名称、参数或目标无效；请按工具说明修正。"
+  },
+  "stale_write": {
+    "ok": false,
+    "error": "version_conflict",
+    "message": "行程已变化，请重新读取后修改。"
+  },
+  "fresh_read": {
+    "ok": true,
+    "exists": true,
+    "version": "9902fee4ff04d44803d51f91799a62de610f1006a7c8e374802d7236ff97d4af",
+    "text": "上午参观，16:00 前返程。"
+  },
+  "revised": {
+    "ok": true,
+    "exists": true,
+    "version": "64adb3eb895c6d063debf6f36a39e16c8b228bc69a802713f90371b5248ecc65",
+    "text": "上午参观，下午改为室内活动，16:00 前返程。"
+  },
+  "events": [
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": true,
+        "name": "itinerary.md",
+        "version": "423b1a079e8467e12cd191758a9def77ee5a4b7c545385d4d63ce7042ae8c308"
+      }
+    },
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": false,
+        "error": "工具名称、参数或目标无效；请按工具说明修正。"
+      }
+    },
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": true,
+        "name": "itinerary.md",
+        "version": "9902fee4ff04d44803d51f91799a62de610f1006a7c8e374802d7236ff97d4af"
+      }
+    },
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": false,
+        "error": "version_conflict",
+        "message": "行程已变化，请重新读取后修改。"
+      }
+    },
+    {
+      "tool": "read_plan",
+      "result": {
+        "ok": true,
+        "exists": true,
+        "version": "9902fee4ff04d44803d51f91799a62de610f1006a7c8e374802d7236ff97d4af",
+        "text": "上午参观，16:00 前返程。"
+      }
+    },
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": true,
+        "name": "itinerary.md",
+        "version": "64adb3eb895c6d063debf6f36a39e16c8b228bc69a802713f90371b5248ecc65"
+      }
+    },
+    {
+      "tool": "read_plan",
+      "result": {
+        "ok": true,
+        "exists": true,
+        "version": "64adb3eb895c6d063debf6f36a39e16c8b228bc69a802713f90371b5248ecc65",
+        "text": "上午参观，下午改为室内活动，16:00 前返程。"
+      }
+    }
+  ]
+}

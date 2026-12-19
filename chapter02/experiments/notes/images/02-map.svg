@@ -1,0 +1,71 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="1300" height="756" viewBox="0 0 1300 756" lang="zh-CN" role="img">
+  <title id="title">第二章 · 2-1 · 参数与版本</title>
+  <desc id="desc">一次保存要过哪些检查？。沿主干向下阅读，分支向右展开。</desc>
+  <rect width="1300" height="756" fill="#f7f9fc" />
+  <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="52" y="72" font-size="46" fill="#162f47" font-weight="700" text-anchor="start">第二章 · 2-1 · 参数与版本</text>
+    <text x="1246" y="66" font-size="22" fill="#536981" font-weight="400" text-anchor="end" letter-spacing="3">CHAPTER 02   /   MIND MAP</text>
+    <rect x="51" y="106" width="572" height="86" rx="18" fill="#162f47" />
+    <text x="83" y="160" font-size="35" fill="white" font-weight="700" text-anchor="start">一次保存要过哪些检查？</text>
+    <g>
+      <rect x="125" y="214" width="1125" height="158" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 192V293H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="293" r="8" fill="#195b97" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="242" width="383" height="102" rx="15" fill="#e5effb" />
+      <circle cx="188" cy="293" r="24" fill="#195b97" />
+      <text x="188" y="302" font-size="25" fill="white" font-weight="700" text-anchor="middle">1</text>
+      <text x="228" y="290" font-size="28" fill="#195b97" font-weight="700" text-anchor="start">参数校验</text>
+      <text x="229" y="323" font-size="21" fill="#195b97" font-weight="400" text-anchor="start">§2.3.3</text>
+      <path d="M532 293H595 M595 249V337" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 249h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="249" r="4.5" fill="#195b97" />
+      <text x="643" y="258" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">新建行程，取得初始版本</text>
+      <path d="M595 293h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="293" r="4.5" fill="#195b97" />
+      <text x="643" y="302" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">把正文改为数字 42</text>
+      <path d="M595 337h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="337" r="4.5" fill="#195b97" />
+      <text x="643" y="346" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">登记表拒绝请求，文件未变</text>
+    </g>
+    <g>
+      <rect x="125" y="388" width="1125" height="158" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 293V467H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="467" r="8" fill="#116c66" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="416" width="383" height="102" rx="15" fill="#dff3ef" />
+      <circle cx="188" cy="467" r="24" fill="#116c66" />
+      <text x="188" y="476" font-size="25" fill="white" font-weight="700" text-anchor="middle">2</text>
+      <text x="228" y="464" font-size="28" fill="#116c66" font-weight="700" text-anchor="start">版本校验</text>
+      <text x="229" y="497" font-size="21" fill="#116c66" font-weight="400" text-anchor="start">§2.3.3</text>
+      <path d="M532 467H595 M595 423V511" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 423h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="423" r="4.5" fill="#116c66" />
+      <text x="643" y="432" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">另一项修改增加返程要求</text>
+      <path d="M595 467h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="467" r="4.5" fill="#116c66" />
+      <text x="643" y="476" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">旧版本提交的正文格式合法</text>
+      <path d="M595 511h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="511" r="4.5" fill="#116c66" />
+      <text x="643" y="520" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">保存工具拒绝过期写入</text>
+    </g>
+    <g>
+      <rect x="125" y="562" width="1125" height="158" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 467V641H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="641" r="8" fill="#99481b" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="590" width="383" height="102" rx="15" fill="#ffeddc" />
+      <circle cx="188" cy="641" r="24" fill="#99481b" />
+      <text x="188" y="650" font-size="25" fill="white" font-weight="700" text-anchor="middle">3</text>
+      <text x="228" y="638" font-size="28" fill="#99481b" font-weight="700" text-anchor="start">合并与核验</text>
+      <text x="229" y="671" font-size="21" fill="#99481b" font-weight="400" text-anchor="start">§2.3.3</text>
+      <path d="M532 641H595 M595 597V685" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 597h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="597" r="4.5" fill="#99481b" />
+      <text x="643" y="606" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">重新读取正文和最新版本</text>
+      <path d="M595 641h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="641" r="4.5" fill="#99481b" />
+      <text x="643" y="650" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">同时保留室内活动与返程要求</text>
+      <path d="M595 685h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="685" r="4.5" fill="#99481b" />
+      <text x="643" y="694" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">回读检查 16:00 是否仍在</text>
+    </g>
+  </g>
+</svg>

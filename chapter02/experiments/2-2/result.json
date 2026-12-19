@@ -1,0 +1,44 @@
+{
+  "first_feedback": {
+    "ok": false,
+    "error": "执行失败，请检查连接或回读当前结果。"
+  },
+  "blind_retry": {
+    "ok": false,
+    "error": "version_conflict",
+    "message": "行程已变化，请重新读取后修改。"
+  },
+  "readback": {
+    "ok": true,
+    "exists": true,
+    "version": "d1667262ef9943fd60b985239946b5397ad29587b6aef264bc9197577b808de9",
+    "text": "第二天 16:00 前返程。"
+  },
+  "desired_state_reached": true,
+  "events": [
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": false,
+        "error": "执行失败，请检查连接或回读当前结果。"
+      }
+    },
+    {
+      "tool": "save_plan",
+      "result": {
+        "ok": false,
+        "error": "version_conflict",
+        "message": "行程已变化，请重新读取后修改。"
+      }
+    },
+    {
+      "tool": "read_plan",
+      "result": {
+        "ok": true,
+        "exists": true,
+        "version": "d1667262ef9943fd60b985239946b5397ad29587b6aef264bc9197577b808de9",
+        "text": "第二天 16:00 前返程。"
+      }
+    }
+  ]
+}
