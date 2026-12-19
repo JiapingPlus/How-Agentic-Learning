@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1804" viewBox="0 0 1300 1804" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">第一章 · 认识智能体</title>
+<desc id="desc">以 Agent 为根节点，沿左侧主干从上到下阅读七个分支，每个分支向右展开。</desc>
+<rect width="1300" height="1804" fill="#f7f9fc"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#162f47">
+<text x="52" y="72" font-size="46" font-weight="700">第一章 · 认识智能体</text>
+<text x="1246" y="66" text-anchor="end" font-size="22" letter-spacing="3" fill="#536981">CHAPTER 01   /   MIND MAP</text>
+<rect x="51" y="106" width="366" height="86" rx="18" fill="#162f47"/>
+<text x="83" y="160" fill="white" font-size="35" font-weight="700">Agent（智能体）</text>
+<g>
+<rect x="125" y="214" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 192V315H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="315" r="8" fill="#195b97" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="264" width="383" height="102" rx="15" fill="#e5effb"/>
+<circle cx="188" cy="315" r="24" fill="#195b97"/>
+<text x="188" y="324" font-size="25" text-anchor="middle" fill="white" font-weight="700">1</text>
+<text x="228" y="312" font-size="28" fill="#195b97" font-weight="700">目标与环境</text>
+<text x="229" y="345" font-size="21" fill="#195b97">§1.1</text>
+<path d="M532 315H820 M820 249V381" stroke="#195b97" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<rect x="566" y="285" width="216" height="60" rx="30" fill="#e5effb" stroke="#195b97"/>
+<text x="674" y="324" font-size="26" text-anchor="middle" font-weight="600" fill="#195b97">智能体循环</text>
+<path d="M820 249h28" stroke="#195b97" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="249" r="4.5" fill="#195b97"/>
+<text x="868" y="258" font-size="26">感知环境，获得观察</text>
+<path d="M820 293h28" stroke="#195b97" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="293" r="4.5" fill="#195b97"/>
+<text x="868" y="302" font-size="26">结合目标和观察作出判断</text>
+<path d="M820 337h28" stroke="#195b97" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="337" r="4.5" fill="#195b97"/>
+<text x="868" y="346" font-size="26">执行选定的行动</text>
+<path d="M820 381h28" stroke="#195b97" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="381" r="4.5" fill="#195b97"/>
+<text x="868" y="390" font-size="26">根据环境反馈调整下一步</text>
+</g>
+<g>
+<rect x="125" y="432" width="1125" height="246" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 315V555H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="555" r="8" fill="#116c66" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="504" width="383" height="102" rx="15" fill="#dff3ef"/>
+<circle cx="188" cy="555" r="24" fill="#116c66"/>
+<text x="188" y="564" font-size="25" text-anchor="middle" fill="white" font-weight="700">2</text>
+<text x="228" y="552" font-size="28" fill="#116c66" font-weight="700">上下文与决策</text>
+<text x="229" y="585" font-size="21" fill="#116c66">§1.2</text>
+<path d="M532 555H595 M595 467V643" stroke="#116c66" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<path d="M595 467h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="467" r="4.5" fill="#116c66"/>
+<text x="643" y="476" font-size="26">Context 是本轮模型能利用的全部输入</text>
+<path d="M595 511h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="511" r="4.5" fill="#116c66"/>
+<text x="643" y="520" font-size="26">系统提示与用户任务说明目标和约束</text>
+<path d="M595 555h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="555" r="4.5" fill="#116c66"/>
+<text x="643" y="564" font-size="26">工具定义说明可用操作及参数</text>
+<path d="M595 599h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="599" r="4.5" fill="#116c66"/>
+<text x="643" y="608" font-size="26">文件名可见，不代表正文已进入上下文</text>
+<path d="M595 643h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="643" r="4.5" fill="#116c66"/>
+<text x="643" y="652" font-size="26">上下文工程关注信息的选择、排列与更新</text>
+</g>
+<g>
+<rect x="125" y="694" width="1125" height="290" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 555V839H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="839" r="8" fill="#99481b" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="788" width="383" height="102" rx="15" fill="#ffeddc"/>
+<circle cx="188" cy="839" r="24" fill="#99481b"/>
+<text x="188" y="848" font-size="25" text-anchor="middle" fill="white" font-weight="700">3</text>
+<text x="228" y="836" font-size="28" fill="#99481b" font-weight="700">模型、程序与工具</text>
+<text x="229" y="869" font-size="21" fill="#99481b">§1.1.3、1.3</text>
+<path d="M532 839H595 M595 729V949" stroke="#99481b" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<path d="M595 729h28" stroke="#99481b" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="729" r="4.5" fill="#99481b"/>
+<text x="643" y="738" font-size="26">程序把消息和工具定义发给模型</text>
+<path d="M595 773h28" stroke="#99481b" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="773" r="4.5" fill="#99481b"/>
+<text x="643" y="782" font-size="26">模型返回工具请求或直接回答</text>
+<path d="M595 817h28" stroke="#99481b" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="817" r="4.5" fill="#99481b"/>
+<text x="643" y="826" font-size="26">程序核验请求，调度相应工具</text>
+<path d="M595 861h28" stroke="#99481b" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="861" r="4.5" fill="#99481b"/>
+<text x="643" y="870" font-size="26">工具读取文件或搜索网页</text>
+<path d="M595 905h28" stroke="#99481b" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="905" r="4.5" fill="#99481b"/>
+<text x="643" y="914" font-size="26">程序把每条结果写回消息，再调用模型</text>
+<path d="M595 949h28" stroke="#99481b" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="949" r="4.5" fill="#99481b"/>
+<text x="643" y="958" font-size="26">没有工具请求时返回答案，达到上限则停止</text>
+</g>
+<g>
+<rect x="125" y="1000" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 839V1101H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="1101" r="8" fill="#57459a" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="1050" width="383" height="102" rx="15" fill="#eeeafd"/>
+<circle cx="188" cy="1101" r="24" fill="#57459a"/>
+<text x="188" y="1110" font-size="25" text-anchor="middle" fill="white" font-weight="700">4</text>
+<text x="228" y="1098" font-size="28" fill="#57459a" font-weight="700">旅行助手的运行轨迹</text>
+<text x="229" y="1131" font-size="21" fill="#57459a">§1.3.4</text>
+<path d="M532 1101H820 M820 1035V1167" stroke="#57459a" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<rect x="566" y="1071" width="216" height="60" rx="30" fill="#eeeafd" stroke="#57459a"/>
+<text x="674" y="1110" font-size="26" text-anchor="middle" font-weight="600" fill="#57459a">一次可能的路径</text>
+<path d="M820 1035h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1035" r="4.5" fill="#57459a"/>
+<text x="868" y="1044" font-size="26">读取 A.md 偏好和 B.md 约束</text>
+<path d="M820 1079h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1079" r="4.5" fill="#57459a"/>
+<text x="868" y="1088" font-size="26">据此搜索候选地点</text>
+<path d="M820 1123h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1123" r="4.5" fill="#57459a"/>
+<text x="868" y="1132" font-size="26">根据结果补查交通和参观信息</text>
+<path d="M820 1167h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1167" r="4.5" fill="#57459a"/>
+<text x="868" y="1176" font-size="26">给出杭州两日游建议</text>
+</g>
+<g>
+<rect x="125" y="1218" width="1125" height="158" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 1101V1297H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="1297" r="8" fill="#57459a" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="1246" width="383" height="102" rx="15" fill="#eeeafd"/>
+<circle cx="188" cy="1297" r="24" fill="#57459a"/>
+<text x="188" y="1306" font-size="25" text-anchor="middle" fill="white" font-weight="700">5</text>
+<text x="228" y="1294" font-size="28" fill="#57459a" font-weight="700">工作流与智能体</text>
+<text x="229" y="1327" font-size="21" fill="#57459a">§1.4.1</text>
+<path d="M532 1297H820 M820 1253V1341" stroke="#57459a" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<rect x="566" y="1267" width="216" height="60" rx="30" fill="#eeeafd" stroke="#57459a"/>
+<text x="674" y="1306" font-size="26" text-anchor="middle" font-weight="600" fill="#57459a">谁决定路径？</text>
+<path d="M820 1253h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1253" r="4.5" fill="#57459a"/>
+<text x="868" y="1262" font-size="26">工作流按预设规则推进</text>
+<path d="M820 1297h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1297" r="4.5" fill="#57459a"/>
+<text x="868" y="1306" font-size="26">智能体根据反馈选择行动</text>
+<path d="M820 1341h28" stroke="#57459a" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="848" cy="1341" r="4.5" fill="#57459a"/>
+<text x="868" y="1350" font-size="26">两者可以在同一任务中组合</text>
+</g>
+<g>
+<rect x="125" y="1392" width="1125" height="158" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 1297V1471H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="1471" r="8" fill="#116c66" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="1420" width="383" height="102" rx="15" fill="#dff3ef"/>
+<circle cx="188" cy="1471" r="24" fill="#116c66"/>
+<text x="188" y="1480" font-size="25" text-anchor="middle" fill="white" font-weight="700">6</text>
+<text x="228" y="1468" font-size="28" fill="#116c66" font-weight="700">自主性的范围与取舍</text>
+<text x="229" y="1501" font-size="21" fill="#116c66">§1.4.2</text>
+<path d="M532 1471H595 M595 1427V1515" stroke="#116c66" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<path d="M595 1427h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1427" r="4.5" fill="#116c66"/>
+<text x="643" y="1436" font-size="26">模型可自选搜索词，程序限定工具和权限</text>
+<path d="M595 1471h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1471" r="4.5" fill="#116c66"/>
+<text x="643" y="1480" font-size="26">步骤明确时，预设流程便于核查和复现</text>
+<path d="M595 1515h28" stroke="#116c66" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1515" r="4.5" fill="#116c66"/>
+<text x="643" y="1524" font-size="26">路径难预设时，动态探索会增加调用成本</text>
+</g>
+<g>
+<rect x="125" y="1566" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef"/>
+<path d="M84 1471V1667H150" stroke="#8da5bb" stroke-width="3" fill="none"/>
+<circle cx="84" cy="1667" r="8" fill="#415973" stroke="#f7f9fc" stroke-width="3"/>
+<rect x="149" y="1616" width="383" height="102" rx="15" fill="#e6edf5"/>
+<circle cx="188" cy="1667" r="24" fill="#415973"/>
+<text x="188" y="1676" font-size="25" text-anchor="middle" fill="white" font-weight="700">7</text>
+<text x="228" y="1664" font-size="28" fill="#415973" font-weight="700">从循环到运行系统</text>
+<text x="229" y="1697" font-size="21" fill="#415973">§1.5</text>
+
+<path d="M532 1667H595 M595 1601V1733" stroke="#415973" stroke-width="2.5" stroke-opacity=".62" fill="none"/>
+<path d="M595 1601h28" stroke="#415973" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1601" r="4.5" fill="#415973"/>
+<text x="643" y="1610" font-size="26">Harness 组织输入、连接工具、控制执行</text>
+<path d="M595 1645h28" stroke="#415973" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1645" r="4.5" fill="#415973"/>
+<text x="643" y="1654" font-size="26">Agent Loop 是其中反复推进任务的核心</text>
+<path d="M595 1689h28" stroke="#415973" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1689" r="4.5" fill="#415973"/>
+<text x="643" y="1698" font-size="26">新增工具可保存行程，MCP 可接入外部服务</text>
+<path d="M595 1733h28" stroke="#415973" stroke-opacity=".62" stroke-width="2.5"/>
+<circle cx="623" cy="1733" r="4.5" fill="#415973"/>
+<text x="643" y="1742" font-size="26">Skill 提供方法，检索和记忆补充所需信息</text>
+</g>
+</g>
+</svg>
