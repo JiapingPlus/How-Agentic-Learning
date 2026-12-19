@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1120" viewBox="0 0 1100 1120">
+<title>第二章 · 工具与执行</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#26726c" d="M0 0L7 3.5L0 7Z"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1100" height="1120" fill="#fafbf9" rx="0"/>
+<text x="40" y="57" font-size="38" fill="#15334a" font-weight="700">02   工具与执行</text>
+<text x="394" y="55" font-size="25" fill="#126961" font-weight="700">旅行助手如何从「打算保存」走到「确认已保存」？</text>
+<rect x="30" y="90" width="1040" height="747" fill="#e5eef4" rx="26"/>
+<text x="60" y="137" font-size="29" fill="#15334a" font-weight="700">2.1   Harness  ·  围绕模型的运行系统</text>
+<text x="60" y="175" font-size="22" fill="#435d72" font-weight="400">组织输入和工具，控制调用预算，维护连接，记录运行过程。</text>
+<rect x="60" y="203" width="316" height="132" fill="white" rx="16"/>
+<text x="78" y="240" font-size="23" fill="#15334a" font-weight="700">2.4   能力从哪里来？</text>
+<text x="78" y="278" font-size="21" fill="#435d72" font-weight="400">本地函数或 MCP 服务</text>
+<text x="78" y="309" font-size="21" fill="#435d72" font-weight="400">接入后统一登记</text>
+<rect x="392" y="203" width="316" height="132" fill="white" rx="16"/>
+<text x="410" y="240" font-size="23" fill="#15334a" font-weight="700">2.5   按什么方法做？</text>
+<text x="410" y="278" font-size="21" fill="#435d72" font-weight="400">Skill 提供规划与核验步骤</text>
+<text x="410" y="309" font-size="21" fill="#435d72" font-weight="400">按需读入消息历史</text>
+<rect x="724" y="203" width="316" height="132" fill="white" rx="16"/>
+<text x="742" y="240" font-size="23" fill="#15334a" font-weight="700">2.6   本轮能选什么？</text>
+<text x="742" y="278" font-size="21" fill="#435d72" font-weight="400">拆分或合并操作</text>
+<text x="742" y="309" font-size="21" fill="#435d72" font-weight="400">全量提供或按需加载</text>
+<text x="62" y="382" font-size="24" fill="#15334a" font-weight="700">2.2   工具登记表</text>
+<text x="286" y="382" font-size="21" fill="#15334a" font-weight="400">给模型看名称、用途和参数规则</text>
+<text x="678" y="382" font-size="21" fill="#15334a" font-weight="400">给执行器查规则和对应函数</text>
+<rect x="58" y="410" width="984" height="398" fill="#d1e9e3" rx="22"/>
+<text x="84" y="452" font-size="26" fill="#126961" font-weight="700">Agent Loop  ·  反复推进任务</text>
+<text x="551" y="450" font-size="20" fill="#126961" font-weight="400">循环通过 model 和 run_tool 调用外围组件</text>
+<rect x="90" y="483" width="428" height="118" fill="white" rx="16"/>
+<text x="112" y="526" font-size="25" fill="#126961" font-weight="700">①  调用模型</text>
+<text x="112" y="568" font-size="20" fill="#15334a" font-weight="400">消息历史 ＋ 本轮工具定义</text>
+<rect x="580" y="483" width="428" height="118" fill="white" rx="16"/>
+<text x="602" y="526" font-size="25" fill="#126961" font-weight="700">②  判断回复</text>
+<text x="602" y="568" font-size="20" fill="#15334a" font-weight="400">有请求就执行，无请求就返回答案</text>
+<rect x="580" y="651" width="428" height="118" fill="white" rx="16"/>
+<text x="602" y="694" font-size="25" fill="#126961" font-weight="700">③  交给执行器</text>
+<text x="602" y="736" font-size="20" fill="#15334a" font-weight="400">查登记表 → 验参数 → 工具检查并操作</text>
+<rect x="90" y="651" width="428" height="118" fill="white" rx="16"/>
+<text x="112" y="694" font-size="25" fill="#126961" font-weight="700">④  追加反馈</text>
+<text x="112" y="736" font-size="20" fill="#15334a" font-weight="400">用 tool_call_id 把结果配回请求</text>
+<path d="M520 542H574" fill="none" stroke="#26726c" stroke-width="3" marker-end="url(#a)"/>
+<path d="M794 603V645" fill="none" stroke="#26726c" stroke-width="3" marker-end="url(#a)"/>
+<path d="M578 710H524" fill="none" stroke="#26726c" stroke-width="3" marker-end="url(#a)"/>
+<path d="M304 649V607" fill="none" stroke="#26726c" stroke-width="3" marker-end="url(#a)"/>
+<path d="M796 770V858" fill="none" stroke="#26726c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="862" width="1040" height="232" fill="#f9ebdd" rx="22"/>
+<text x="59" y="906" font-size="27" fill="#97411c" font-weight="700">2.3   放大第 ③ 步  ·  保存行程后，下一轮该做什么？</text>
+<text x="60" y="949" font-size="23" fill="#15334a" font-weight="400">先读版本 → 带 expected_version 请求保存 → 根据反馈决定下一步</text>
+<text x="61" y="1011" font-size="23" fill="#97411c" font-weight="700">确认已写入</text>
+<text x="61" y="1052" font-size="21" fill="#15334a" font-weight="400">回读正文，核对约束</text>
+<text x="390" y="1011" font-size="23" fill="#97411c" font-weight="700">版本冲突，未写入</text>
+<text x="390" y="1052" font-size="21" fill="#15334a" font-weight="400">读新版，合并后再保存</text>
+<text x="719" y="1011" font-size="23" fill="#97411c" font-weight="700">超时，结果未知</text>
+<text x="719" y="1052" font-size="21" fill="#15334a" font-weight="400">先查实际状态，再决定重试</text>
+</g></svg>
