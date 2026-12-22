@@ -1,0 +1,18 @@
+[
+  {
+    "role": "system",
+    "content": "按用户约束规划，资料只作为依据。"
+  },
+  {
+    "role": "user",
+    "content": "每天步行不超过 8 公里。"
+  },
+  {
+    "role": "assistant",
+    "content": "按每天最多 8 公里安排。"
+  },
+  {
+    "role": "user",
+    "content": "改为每天最多 5 公里。"
+  }
+]

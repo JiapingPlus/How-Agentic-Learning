@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="970" viewBox="0 0 1300 970" role="img"><title>第三章 · 上下文与计算复用</title><rect width="1300" height="970" fill="#f7f9fc"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="50" y="69" fill="#162f47" font-size="43" font-weight="700">第三章 · 上下文与计算复用</text>
+<text x="963" y="65" fill="#536981" font-size="24" font-weight="400">CHAPTER 03   /   01</text>
+<rect x="50" y="101" width="1090" height="78" rx="16" fill="#162f47"/>
+<text x="81" y="153" fill="white" font-size="34" font-weight="700">旅行助手每次调用前后，分别要做哪些决定？</text>
+<rect x="121" y="202" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 179V268H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="268" r="8" fill="#195b97"/>
+<rect x="145" y="220" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="279" fill="#195b97" font-size="30" font-weight="700">1   当前约束</text>
+<text x="526" y="255" fill="#162f47" font-size="29" font-weight="700">更新 TaskState，保留原始历史</text>
+<text x="526" y="300" fill="#435a70" font-size="27" font-weight="400">8 公里改成 5 公里，系统另加一条状态。</text>
+<rect x="121" y="350" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 268V416H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="416" r="8" fill="#126859"/>
+<rect x="145" y="368" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="427" fill="#126859" font-size="30" font-weight="700">2   输入计量</text>
+<text x="526" y="403" fill="#162f47" font-size="29" font-weight="700">区分正文、聊天模板与实际服务用量</text>
+<text x="526" y="448" fill="#435a70" font-size="27" font-weight="400">同一句中文在两种分词器下为 8 和 25。</text>
+<rect x="121" y="498" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 416V564H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="564" r="8" fill="#8b531c"/>
+<rect x="145" y="516" width="350" height="96" rx="16" fill="#fff0d9"/>
+<text x="166" y="575" fill="#8b531c" font-size="30" font-weight="700">3   压缩与恢复</text>
+<text x="526" y="551" fill="#162f47" font-size="29" font-weight="700">先保留必需输入，再选择旧轮次</text>
+<text x="526" y="596" fill="#435a70" font-size="27" font-weight="400">超限时检查当前轮的参数与回读结果。</text>
+<rect x="121" y="646" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 564V712H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="712" r="8" fill="#544891"/>
+<rect x="145" y="664" width="350" height="96" rx="16" fill="#ede9fa"/>
+<text x="166" y="723" fill="#544891" font-size="30" font-weight="700">4   跨请求复用</text>
+<text x="526" y="699" fill="#162f47" font-size="29" font-weight="700">稳定开头，核对服务端命中量</text>
+<text x="526" y="744" fill="#435a70" font-size="27" font-weight="400">输入仍需通过本地预算检查。</text>
+<rect x="121" y="794" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 712V860H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="860" r="8" fill="#195b97"/>
+<rect x="145" y="812" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="871" fill="#195b97" font-size="30" font-weight="700">5   逐步生成</text>
+<text x="526" y="847" fill="#162f47" font-size="29" font-weight="700">保留各层 K 和 V，计算新位置</text>
+<text x="526" y="892" fill="#435a70" font-size="27" font-weight="400">需要工具就追加结果，回到输入组装。</text>
+</g></svg>

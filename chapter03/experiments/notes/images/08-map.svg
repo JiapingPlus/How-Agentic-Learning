@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1118" viewBox="0 0 1300 1118" role="img"><title>综合题二 · 企业知识库 Agent</title><rect width="1300" height="1118" fill="#f7f9fc"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="50" y="69" fill="#162f47" font-size="43" font-weight="700">综合题二 · 企业知识库 Agent</text>
+<text x="963" y="65" fill="#536981" font-size="24" font-weight="400">CHAPTER 03   /   08</text>
+<rect x="50" y="101" width="1090" height="78" rx="16" fill="#162f47"/>
+<text x="81" y="153" fill="white" font-size="34" font-weight="700">员工改了出差城市，如何保证引用仍然适用？</text>
+<rect x="121" y="202" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 179V268H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="268" r="8" fill="#195b97"/>
+<rect x="145" y="220" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="279" fill="#195b97" font-size="30" font-weight="700">1   受理</text>
+<text x="526" y="255" fill="#162f47" font-size="29" font-weight="700">身份由应用取得，记录城市、日期、职级</text>
+<text x="526" y="300" fill="#435a70" font-size="27" font-weight="400">缺字段先追问，改口后作废旧城市证据。</text>
+<rect x="121" y="350" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 268V416H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="416" r="8" fill="#126859"/>
+<rect x="145" y="368" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="427" fill="#126859" font-size="30" font-weight="700">2   检索</text>
+<text x="526" y="403" fill="#162f47" font-size="29" font-weight="700">先按租户和权限限定范围，再召回</text>
+<text x="526" y="448" fill="#435a70" font-size="27" font-weight="400">按有效期、适用范围、条款版本过滤。</text>
+<rect x="121" y="498" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 416V564H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="564" r="8" fill="#8b531c"/>
+<rect x="145" y="516" width="350" height="96" rx="16" fill="#fff0d9"/>
+<text x="166" y="575" fill="#8b531c" font-size="30" font-weight="700">3   验证</text>
+<text x="526" y="551" fill="#162f47" font-size="29" font-weight="700">逐项找住宿标准与超标审批依据</text>
+<text x="526" y="596" fill="#435a70" font-size="27" font-weight="400">缺项、同级冲突或失权时停止下结论。</text>
+<rect x="121" y="646" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 564V712H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="712" r="8" fill="#544891"/>
+<rect x="145" y="664" width="350" height="96" rx="16" fill="#ede9fa"/>
+<text x="166" y="723" fill="#544891" font-size="30" font-weight="700">4   组装</text>
+<text x="526" y="699" fill="#162f47" font-size="29" font-weight="700">稳定规则在前，按需选工具与近期整轮</text>
+<text x="526" y="744" fill="#435a70" font-size="27" font-weight="400">预算不足先删冗余，关键证据不能截断。</text>
+<rect x="121" y="794" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 712V860H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="860" r="8" fill="#195b97"/>
+<rect x="145" y="812" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="871" fill="#195b97" font-size="30" font-weight="700">5   回读</text>
+<text x="526" y="847" fill="#162f47" font-size="29" font-weight="700">引用定位到版本和条款，重新检查权限</text>
+<text x="526" y="892" fill="#435a70" font-size="27" font-weight="400">新增工具结果回到预算检查，再次估算。</text>
+<rect x="121" y="942" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 860V1008H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="1008" r="8" fill="#126859"/>
+<rect x="145" y="960" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="1019" fill="#126859" font-size="30" font-weight="700">6   交付</text>
+<text x="526" y="995" fill="#162f47" font-size="29" font-weight="700">逐项核对结论与原文，附出处</text>
+<text x="526" y="1040" fill="#435a70" font-size="27" font-weight="400">失败时说明缺口，记录版本、用量和耗时。</text>
+</g></svg>

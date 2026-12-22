@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="822" viewBox="0 0 1300 822" role="img"><title>3-4 · 共同前缀</title><rect width="1300" height="822" fill="#f7f9fc"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="50" y="69" fill="#162f47" font-size="43" font-weight="700">3-4 · 共同前缀</text>
+<text x="963" y="65" fill="#536981" font-size="24" font-weight="400">CHAPTER 03   /   06</text>
+<rect x="50" y="101" width="1090" height="78" rx="16" fill="#162f47"/>
+<text x="81" y="153" fill="white" font-size="34" font-weight="700">固定资料不变，只把动态代号从前面移到最后。</text>
+<rect x="121" y="202" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 179V268H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="268" r="8" fill="#195b97"/>
+<rect x="145" y="220" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="279" fill="#195b97" font-size="30" font-weight="700">1   组装</text>
+<text x="526" y="255" fill="#162f47" font-size="29" font-weight="700">前置、后置各做一次重复组与变化组</text>
+<text x="526" y="300" fill="#435a70" font-size="27" font-weight="400">每组 4 条消息，共 16 条，未发送。</text>
+<rect x="121" y="350" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 268V416H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="416" r="8" fill="#126859"/>
+<rect x="145" y="368" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="427" fill="#126859" font-size="30" font-weight="700">2   本机比较</text>
+<text x="526" y="403" fill="#162f47" font-size="29" font-weight="700">紧凑 JSON 编码后，遇首个差异停止</text>
+<text x="526" y="448" fill="#435a70" font-size="27" font-weight="400">前置 305 字节，后置 5,717 字节。</text>
+<rect x="121" y="498" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 416V564H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="564" r="8" fill="#8b531c"/>
+<rect x="145" y="516" width="350" height="96" rx="16" fill="#fff0d9"/>
+<text x="166" y="575" fill="#8b531c" font-size="30" font-weight="700">3   教材记录</text>
+<text x="526" y="551" fill="#162f47" font-size="29" font-weight="700">独立读取 8 次请求，核对回答代号</text>
+<text x="526" y="596" fill="#435a70" font-size="27" font-weight="400">确认命中量与未命中量之和等于输入量。</text>
+<rect x="121" y="646" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 564V712H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="712" r="8" fill="#544891"/>
+<rect x="145" y="664" width="350" height="96" rx="16" fill="#ede9fa"/>
+<text x="166" y="723" fill="#544891" font-size="30" font-weight="700">4   解读</text>
+<text x="526" y="699" fill="#162f47" font-size="29" font-weight="700">B、C 前置命中 0，后置命中 1,408</text>
+<text x="526" y="744" fill="#435a70" font-size="27" font-weight="400">单独看延迟，缺失计量时不填零。</text>
+</g></svg>

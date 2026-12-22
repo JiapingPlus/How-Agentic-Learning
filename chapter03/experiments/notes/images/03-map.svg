@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="822" viewBox="0 0 1300 822" role="img"><title>3-1 · 文本与聊天模板</title><rect width="1300" height="822" fill="#f7f9fc"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="50" y="69" fill="#162f47" font-size="43" font-weight="700">3-1 · 文本与聊天模板</text>
+<text x="963" y="65" fill="#536981" font-size="24" font-weight="400">CHAPTER 03   /   03</text>
+<rect x="50" y="101" width="1090" height="78" rx="16" fill="#162f47"/>
+<text x="81" y="153" fill="white" font-size="34" font-weight="700">同一句话在两种分词器中，输入量如何变化？</text>
+<rect x="121" y="202" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 179V268H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="268" r="8" fill="#195b97"/>
+<rect x="145" y="220" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="279" fill="#195b97" font-size="30" font-weight="700">1   取样</text>
+<text x="526" y="255" fill="#162f47" font-size="29" font-weight="700">12 个样本 × 2 个分词器</text>
+<text x="526" y="300" fill="#435a70" font-size="27" font-weight="400">分别记录码点数、UTF-8 字节数。</text>
+<rect x="121" y="350" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 268V416H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="416" r="8" fill="#126859"/>
+<rect x="145" y="368" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="427" fill="#126859" font-size="30" font-weight="700">2   正文</text>
+<text x="526" y="403" fill="#162f47" font-size="29" font-weight="700">不加特殊标记，统计 ID 序列长度</text>
+<text x="526" y="448" fill="#435a70" font-size="27" font-weight="400">通过字符区间检查分词边界。</text>
+<rect x="121" y="498" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 416V564H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="564" r="8" fill="#8b531c"/>
+<rect x="145" y="516" width="350" height="96" rx="16" fill="#fff0d9"/>
+<text x="166" y="575" fill="#8b531c" font-size="30" font-weight="700">3   聊天</text>
+<text x="526" y="551" fill="#162f47" font-size="29" font-weight="700">渲染模板再编码，与直接编码比对</text>
+<text x="526" y="596" fill="#435a70" font-size="27" font-weight="400">两条路径的 ID 不同就停止。</text>
+<rect x="121" y="646" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 564V712H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="712" r="8" fill="#544891"/>
+<rect x="145" y="664" width="350" height="96" rx="16" fill="#ede9fa"/>
+<text x="166" y="723" fill="#544891" font-size="30" font-weight="700">4   核验</text>
+<text x="526" y="699" fill="#162f47" font-size="29" font-weight="700">比较正文与聊天长度，检查 24 条记录</text>
+<text x="526" y="744" fill="#435a70" font-size="27" font-weight="400">空正文也有 12 或 30 个模板 token。</text>
+</g></svg>

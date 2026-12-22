@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="822" viewBox="0 0 1300 822" role="img"><title>3-3 · KV 复用</title><rect width="1300" height="822" fill="#f7f9fc"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="50" y="69" fill="#162f47" font-size="43" font-weight="700">3-3 · KV 复用</text>
+<text x="963" y="65" fill="#536981" font-size="24" font-weight="400">CHAPTER 03   /   05</text>
+<rect x="50" y="101" width="1090" height="78" rx="16" fill="#162f47"/>
+<text x="81" y="153" fill="white" font-size="34" font-weight="700">怎样验证减少重算后仍得到接近的词表得分？</text>
+<rect x="121" y="202" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 179V268H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="268" r="8" fill="#195b97"/>
+<rect x="145" y="220" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="279" fill="#195b97" font-size="30" font-weight="700">1   预填充</text>
+<text x="526" y="255" fill="#162f47" font-size="29" font-weight="700">相同模型，共同处理前 24 个位置</text>
+<text x="526" y="300" fill="#435a70" font-size="27" font-weight="400">缓存路径为每一层保存 K 和 V。</text>
+<rect x="121" y="350" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 268V416H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="416" r="8" fill="#126859"/>
+<rect x="145" y="368" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="427" fill="#126859" font-size="30" font-weight="700">2   解码</text>
+<text x="526" y="403" fill="#162f47" font-size="29" font-weight="700">完整路径输入 25 至 32 个位置</text>
+<text x="526" y="448" fill="#435a70" font-size="27" font-weight="400">缓存路径每次输入一个指定的新 token。</text>
+<rect x="121" y="498" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 416V564H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="564" r="8" fill="#8b531c"/>
+<rect x="145" y="516" width="350" height="96" rx="16" fill="#fff0d9"/>
+<text x="166" y="575" fill="#8b531c" font-size="30" font-weight="700">3   逐项核对</text>
+<text x="526" y="551" fill="#162f47" font-size="29" font-weight="700">比较 9 个位置的 442,368 项得分</text>
+<text x="526" y="596" fill="#435a70" font-size="27" font-weight="400">检查容差、首选项和历史前缀。</text>
+<rect x="121" y="646" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 564V712H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="712" r="8" fill="#544891"/>
+<rect x="145" y="664" width="350" height="96" rx="16" fill="#ede9fa"/>
+<text x="166" y="723" fill="#544891" font-size="30" font-weight="700">4   性能</text>
+<text x="526" y="699" fill="#162f47" font-size="29" font-weight="700">单独比较 8 步解码，不混入预填充</text>
+<text x="526" y="744" fill="#435a70" font-size="27" font-weight="400">同时记录耗时与 KV 张量逻辑容量。</text>
+</g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="970" viewBox="0 0 1300 970" role="img"><title>3-2 · 行程与输入预算</title><rect width="1300" height="970" fill="#f7f9fc"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="50" y="69" fill="#162f47" font-size="43" font-weight="700">3-2 · 行程与输入预算</text>
+<text x="963" y="65" fill="#536981" font-size="24" font-weight="400">CHAPTER 03   /   04</text>
+<rect x="50" y="101" width="1090" height="78" rx="16" fill="#162f47"/>
+<text x="81" y="153" fill="white" font-size="34" font-weight="700">为什么行程写入成功，最终回复却没有生成？</text>
+<rect x="121" y="202" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 179V268H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="268" r="8" fill="#195b97"/>
+<rect x="145" y="220" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="279" fill="#195b97" font-size="30" font-weight="700">1   共同起点</text>
+<text x="526" y="255" fill="#162f47" font-size="29" font-weight="700">三轮对话确认 3 公里和 16:00 返回</text>
+<text x="526" y="300" fill="#435a70" font-size="27" font-weight="400">复制历史、状态、归档及同一份行程。</text>
+<rect x="121" y="350" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 268V416H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="416" r="8" fill="#126859"/>
+<rect x="145" y="368" width="350" height="96" rx="16" fill="#dff3ef"/>
+<text x="166" y="427" fill="#126859" font-size="30" font-weight="700">2   预算分组</text>
+<text x="526" y="403" fill="#162f47" font-size="29" font-weight="700">第四轮同题，输入上限 28,000 / 12,000</text>
+<text x="526" y="448" fill="#435a70" font-size="27" font-weight="400">首个请求分别包含 43 条和 13 条消息。</text>
+<rect x="121" y="498" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 416V564H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="564" r="8" fill="#8b531c"/>
+<rect x="145" y="516" width="350" height="96" rx="16" fill="#fff0d9"/>
+<text x="166" y="575" fill="#8b531c" font-size="30" font-weight="700">3   选择历史</text>
+<text x="526" y="551" fill="#162f47" font-size="29" font-weight="700">系统、状态和当前整轮优先保留</text>
+<text x="526" y="596" fill="#435a70" font-size="27" font-weight="400">旧工具正文归档，从近到远按整轮加入。</text>
+<rect x="121" y="646" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 564V712H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="712" r="8" fill="#544891"/>
+<rect x="145" y="664" width="350" height="96" rx="16" fill="#ede9fa"/>
+<text x="166" y="723" fill="#544891" font-size="30" font-weight="700">4   执行工具</text>
+<text x="526" y="699" fill="#162f47" font-size="29" font-weight="700">两组都完成写入与回读</text>
+<text x="526" y="744" fill="#435a70" font-size="27" font-weight="400">有工具结果就回到预算检查，重新组装。</text>
+<rect x="121" y="794" width="1128" height="132" rx="16" fill="white"/>
+<path d="M84 712V860H152" stroke="#8da5bb" stroke-width="3" fill="none"/><circle cx="84" cy="860" r="8" fill="#195b97"/>
+<rect x="145" y="812" width="350" height="96" rx="16" fill="#e5effb"/>
+<text x="166" y="871" fill="#195b97" font-size="30" font-weight="700">5   分支结果</text>
+<text x="526" y="847" fill="#162f47" font-size="29" font-weight="700">宽组完成，紧组必需输入达到 13,896</text>
+<text x="526" y="892" fill="#435a70" font-size="27" font-weight="400">紧组停止提交，文件仍然保存。</text>
+</g></svg>
