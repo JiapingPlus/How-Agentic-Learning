@@ -1,6 +1,6 @@
 # 第三章 · 理解上下文
 
-[实验笔记](notes/experiment_notes.md) · [打印版 PDF](notes/experiment_notes.pdf) · [总览图](notes/images/01-map.svg) · [三道综合题与完整流程图](exercises/README.md) · [章节源码阅读清单](../notes/source_reading_checklist.md)
+[实验笔记](notes/experiment_notes.md) · [打印版 PDF](notes/experiment_notes.pdf) · [总览图](notes/images/01-map.svg) · [三道综合题与完整流程图](exercises/README.md) · [章节学习笔记](../notes/study_notes.md) · [源码阅读清单](../notes/source_reading_checklist.md)
 
 | 实验 | 实验数据 | 导图 | 终端记录 | 原始目录名 |
 | --- | --- | --- | --- | --- |

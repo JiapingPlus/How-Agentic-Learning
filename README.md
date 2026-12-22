@@ -7,14 +7,14 @@
 | 章节 | 笔记 | 实验 |
 | --- | --- | --- |
 | [01 · 认识智能体](chapter01/README.md) | [学习笔记](chapter01/notes/study_notes.md) · [PDF](chapter01/notes/study_notes.pdf) · [源码复习](chapter01/notes/review_notes.md) | [旅行助手基线](chapter01/experiments/01-baseline/README.md) |
-| [02 · 工具与执行](chapter02/notes/) | [学习笔记](chapter02/notes/study_notes.md) · [PDF](chapter02/notes/study_notes.pdf) · [源码阅读清单](chapter02/notes/source_reading_checklist.md) · [PDF](chapter02/notes/source_reading_checklist.pdf)| - |
-
-
+| [02 · 工具与执行](chapter02/notes/) | [学习笔记](chapter02/notes/study_notes.md) · [PDF](chapter02/notes/study_notes.pdf) · [源码阅读清单](chapter02/notes/source_reading_checklist.md) · [PDF](chapter02/notes/source_reading_checklist.pdf) | [实验 2-1 至 2-5](chapter02/experiments/README.md) · [实验笔记](chapter02/experiments/notes/experiment_notes.md) · [PDF](chapter02/experiments/notes/experiment_notes.pdf) |
+| [03 · 理解上下文](chapter03/notes/) | [学习笔记](chapter03/notes/study_notes.md) · [PDF](chapter03/notes/study_notes.pdf) · [源码阅读清单](chapter03/notes/source_reading_checklist.md) · [PDF](chapter03/notes/source_reading_checklist.pdf) | [实验 3-1 至 3-4](chapter03/experiments/README.md) · [实验笔记](chapter03/experiments/notes/experiment_notes.md) · [PDF](chapter03/experiments/notes/experiment_notes.pdf) · [综合思考题](chapter03/experiments/exercises/README.md) |
 
 第一章用杭州两日游任务跟踪一次完整的 Agent 运行。可以直接阅读[消息轨迹](chapter01/experiments/01-baseline/messages.json)，也可以按[环境配置](chapter01/README.md#setup)在本地运行。
 
 第二章在第一章旅行助手的基础上，学习工具登记、参数校验、执行反馈与异常恢复，以及 MCP、Agent Skills 和工具按需加载。可以先查看[源码流程图](chapter02/notes/images/00-travel_assistant.svg)，再结合源码阅读清单学习。
 
+第三章从旅行助手连续修改行程的过程出发，观察模型每次调用能看到哪些信息。可以先看[章节思维导图](chapter03/notes/chapter03-mind-map.svg)，再跟着[源码流程图](chapter03/notes/images/00-travel_assistant.svg)学习输入预算、压缩与回读，最后通过实验比较 KV 缓存和前缀缓存的作用。[企业知识库示例](chapter03/experiments/exercises/enterprise_agent.py)将这些知识应用到制度检索和引用核对中。
 
 ## 来源与许可
 
@@ -22,5 +22,6 @@
 
 - [第一章 · 认识智能体](https://github.com/datawhalechina/how-agentic/tree/6758e42c9626fab922af1c80dcf7efc1f2004adf/code/chapter01)：将原脚本分为两份，重写中英文学习注释，保留原始执行逻辑、示例资料与环境文件。
 - [第二章 · 工具与执行](https://github.com/datawhalechina/how-agentic/tree/6758e42c9626fab922af1c80dcf7efc1f2004adf/code/chapter02)：整理章节学习笔记、源码阅读清单及个人理解。
+- [第三章 · 理解上下文](https://github.com/datawhalechina/how-agentic/tree/6758e42c9626fab922af1c80dcf7efc1f2004adf/code/chapter03) 的笔记与实验记录涵盖分词、上下文恢复和计算复用。实验 3-4 区分本机前缀比较与教材提供的服务端测量。
 
 改编内容沿用 [CC BY-NC-SA 4.0](LICENSE)。第三方依赖各自遵循其原许可。
