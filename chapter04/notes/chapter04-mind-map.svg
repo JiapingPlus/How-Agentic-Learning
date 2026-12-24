@@ -1,0 +1,234 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="1300" height="2372" viewBox="0 0 1300 2372" lang="zh-CN" role="img">
+  <title id="title">第四章 · 知识与记忆</title>
+  <desc id="desc">外部依据与个人要求。沿主干向下阅读，分支向右展开。</desc>
+  <rect width="1300" height="2372" fill="#f7f9fc" />
+  <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="52" y="72" font-size="46" fill="#162f47" font-weight="700" text-anchor="start">第四章 · 知识与记忆</text>
+    <text x="1246" y="66" font-size="22" fill="#536981" font-weight="400" text-anchor="end" letter-spacing="3">CHAPTER 04   /   MIND MAP</text>
+    <rect x="51" y="106" width="572" height="86" rx="18" fill="#162f47" />
+    <text x="83" y="160" font-size="35" fill="white" font-weight="700" text-anchor="start">外部依据与个人要求</text>
+    <g>
+      <rect x="125" y="214" width="1125" height="158" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 192V293H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="293" r="8" fill="#195b97" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="242" width="383" height="102" rx="15" fill="#e5effb" />
+      <circle cx="188" cy="293" r="24" fill="#195b97" />
+      <text x="188" y="302" font-size="25" fill="white" font-weight="700" text-anchor="middle">1</text>
+      <text x="228" y="290" font-size="28" fill="#195b97" font-weight="700" text-anchor="start">信息从哪里来</text>
+      <text x="229" y="323" font-size="21" fill="#195b97" font-weight="400" text-anchor="start">§4.1.1–4.1.2</text>
+      <path d="M532 293H595 M595 249V337" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 249h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="249" r="4.5" fill="#195b97" />
+      <text x="643" y="258" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">外部知识提供可查证的事实</text>
+      <path d="M595 293h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="293" r="4.5" fill="#195b97" />
+      <text x="643" y="302" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">交互记忆保留用户确认过的要求</text>
+      <path d="M595 337h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="337" r="4.5" fill="#195b97" />
+      <text x="643" y="346" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">上下文汇集本轮决策需要的信息</text>
+    </g>
+    <g>
+      <rect x="125" y="388" width="1125" height="246" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 293V511H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="511" r="8" fill="#116c66" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="460" width="383" height="102" rx="15" fill="#dff3ef" />
+      <circle cx="188" cy="511" r="24" fill="#116c66" />
+      <text x="188" y="520" font-size="25" fill="white" font-weight="700" text-anchor="middle">2</text>
+      <text x="228" y="508" font-size="28" fill="#116c66" font-weight="700" text-anchor="start">检索增强生成</text>
+      <text x="229" y="541" font-size="21" fill="#116c66" font-weight="400" text-anchor="start">§4.1.3</text>
+      <path d="M532 511H820 M820 423V599" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <rect x="566" y="481" width="216" height="60" rx="30" fill="#dff3ef" stroke="#116c66" />
+      <text x="674" y="520" font-size="26" fill="#116c66" font-weight="600" text-anchor="middle">RAG 设计</text>
+      <path d="M820 423h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="423" r="4.5" fill="#116c66" />
+      <text x="868" y="432" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">基础型先检索再生成</text>
+      <path d="M820 467h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="467" r="4.5" fill="#116c66" />
+      <text x="868" y="476" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">增强型优化查询和排序</text>
+      <path d="M820 511h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="511" r="4.5" fill="#116c66" />
+      <text x="868" y="520" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">图结构沿实体关系查找</text>
+      <path d="M820 555h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="555" r="4.5" fill="#116c66" />
+      <text x="868" y="564" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">智能体按需调用检索工具</text>
+      <path d="M820 599h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="599" r="4.5" fill="#116c66" />
+      <text x="868" y="608" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">各模块可按任务组合</text>
+    </g>
+    <g>
+      <rect x="125" y="650" width="1125" height="246" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 511V773H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="773" r="8" fill="#99481b" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="722" width="383" height="102" rx="15" fill="#ffeddc" />
+      <circle cx="188" cy="773" r="24" fill="#99481b" />
+      <text x="188" y="782" font-size="25" fill="white" font-weight="700" text-anchor="middle">3</text>
+      <text x="228" y="770" font-size="28" fill="#99481b" font-weight="700" text-anchor="start">从资料到候选片段</text>
+      <text x="229" y="803" font-size="21" fill="#99481b" font-weight="400" text-anchor="start">§4.2</text>
+      <path d="M532 773H595 M595 685V861" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 685h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="685" r="4.5" fill="#99481b" />
+      <text x="643" y="694" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">读取资料时记录来源和版本</text>
+      <path d="M595 729h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="729" r="4.5" fill="#99481b" />
+      <text x="643" y="738" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">按段落切分，保留片段在原文中的位置</text>
+      <path d="M595 773h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="773" r="4.5" fill="#99481b" />
+      <text x="643" y="782" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">查询和片段使用相同的切词规则</text>
+      <path d="M595 817h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="817" r="4.5" fill="#99481b" />
+      <text x="643" y="826" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">BM25 综合词项稀有度、词频和片段长度</text>
+      <path d="M595 861h28" stroke="#99481b" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="861" r="4.5" fill="#99481b" />
+      <text x="643" y="870" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">围绕命中位置回读原文，补全条件和例外</text>
+    </g>
+    <g>
+      <rect x="125" y="912" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 773V1013H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="1013" r="8" fill="#57459a" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="962" width="383" height="102" rx="15" fill="#eeeafd" />
+      <circle cx="188" cy="1013" r="24" fill="#57459a" />
+      <text x="188" y="1022" font-size="25" fill="white" font-weight="700" text-anchor="middle">4</text>
+      <text x="228" y="1010" font-size="28" fill="#57459a" font-weight="700" text-anchor="start">混合检索与重排</text>
+      <text x="229" y="1043" font-size="21" fill="#57459a" font-weight="400" text-anchor="start">§4.3.1–4.3.2</text>
+      <path d="M532 1013H595 M595 947V1079" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 947h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="947" r="4.5" fill="#57459a" />
+      <text x="643" y="956" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">词项检索匹配站名、编号等精确线索</text>
+      <path d="M595 991h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="991" r="4.5" fill="#57459a" />
+      <text x="643" y="1000" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">向量检索找出措辞不同、语义相近的片段</text>
+      <path d="M595 1035h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1035" r="4.5" fill="#57459a" />
+      <text x="643" y="1044" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">RRF 按各路名次融合，避免分数尺度差异</text>
+      <path d="M595 1079h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1079" r="4.5" fill="#57459a" />
+      <text x="643" y="1088" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">重排时再比较问题与候选片段的相关性</text>
+    </g>
+    <g>
+      <rect x="125" y="1130" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 1013V1231H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="1231" r="8" fill="#57459a" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="1180" width="383" height="102" rx="15" fill="#eeeafd" />
+      <circle cx="188" cy="1231" r="24" fill="#57459a" />
+      <text x="188" y="1240" font-size="25" fill="white" font-weight="700" text-anchor="middle">5</text>
+      <text x="228" y="1228" font-size="28" fill="#57459a" font-weight="700" text-anchor="start">证据够不够</text>
+      <text x="229" y="1261" font-size="21" fill="#57459a" font-weight="400" text-anchor="start">§4.3.3–4.3.4</text>
+      <path d="M532 1231H820 M820 1165V1297" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <rect x="566" y="1201" width="216" height="60" rx="30" fill="#eeeafd" stroke="#57459a" />
+      <text x="674" y="1240" font-size="26" fill="#57459a" font-weight="600" text-anchor="middle">杭州东站接人</text>
+      <path d="M820 1165h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="1165" r="4.5" fill="#57459a" />
+      <text x="868" y="1174" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">查到出口方向后核对站名</text>
+      <path d="M820 1209h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="1209" r="4.5" fill="#57459a" />
+      <text x="868" y="1218" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">缺少对应关系就补查线路</text>
+      <path d="M820 1253h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="1253" r="4.5" fill="#57459a" />
+      <text x="868" y="1262" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">依据齐全时注明出处作答</text>
+      <path d="M820 1297h28" stroke="#57459a" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="848" cy="1297" r="4.5" fill="#57459a" />
+      <text x="868" y="1306" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">反复查无新信息就说明缺口</text>
+    </g>
+    <g>
+      <rect x="125" y="1348" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 1231V1449H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="1449" r="8" fill="#116c66" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="1398" width="383" height="102" rx="15" fill="#dff3ef" />
+      <circle cx="188" cy="1449" r="24" fill="#116c66" />
+      <text x="188" y="1458" font-size="25" fill="white" font-weight="700" text-anchor="middle">6</text>
+      <text x="228" y="1446" font-size="28" fill="#116c66" font-weight="700" text-anchor="start">跨会话保存偏好</text>
+      <text x="229" y="1479" font-size="21" fill="#116c66" font-weight="400" text-anchor="start">§4.4.1–4.4.3</text>
+      <path d="M532 1449H595 M595 1383V1515" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 1383h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1383" r="4.5" fill="#116c66" />
+      <text x="643" y="1392" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">辨别要记住的是事实、经历还是操作方法</text>
+      <path d="M595 1427h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1427" r="4.5" fill="#116c66" />
+      <text x="643" y="1436" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">用结构化档案记录旅行偏好及其来源</text>
+      <path d="M595 1471h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1471" r="4.5" fill="#116c66" />
+      <text x="643" y="1480" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">按用户和行程限定偏好的适用范围</text>
+      <path d="M595 1515h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1515" r="4.5" fill="#116c66" />
+      <text x="643" y="1524" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">用户确认后写入，新会话按范围重新读取</text>
+    </g>
+    <g>
+      <rect x="125" y="1566" width="1125" height="246" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 1449V1689H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="1689" r="8" fill="#415973" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="1638" width="383" height="102" rx="15" fill="#e6edf5" />
+      <circle cx="188" cy="1689" r="24" fill="#415973" />
+      <text x="188" y="1698" font-size="25" fill="white" font-weight="700" text-anchor="middle">7</text>
+      <text x="228" y="1686" font-size="28" fill="#415973" font-weight="700" text-anchor="start">哪条记录生效</text>
+      <text x="229" y="1719" font-size="21" fill="#415973" font-weight="400" text-anchor="start">§4.4.4–4.4.5</text>
+      <path d="M532 1689H595 M595 1601V1777" stroke="#415973" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 1601h28" stroke="#415973" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1601" r="4.5" fill="#415973" />
+      <text x="643" y="1610" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">修订保留历史，撤回后停用旧值</text>
+      <path d="M595 1645h28" stroke="#415973" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1645" r="4.5" fill="#415973" />
+      <text x="643" y="1654" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">先筛选有效记录，再选生效时间最晚的一条</text>
+      <path d="M595 1689h28" stroke="#415973" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1689" r="4.5" fill="#415973" />
+      <text x="643" y="1698" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">生效时间相同时取修订号更大的记录</text>
+      <path d="M595 1733h28" stroke="#415973" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1733" r="4.5" fill="#415973" />
+      <text x="643" y="1742" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">上限从 8 改为 5 公里，补录旧值仍用 5 公里</text>
+      <path d="M595 1777h28" stroke="#415973" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1777" r="4.5" fill="#415973" />
+      <text x="643" y="1786" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">写入前核对最新修订号，防止并发冲突</text>
+    </g>
+    <g>
+      <rect x="125" y="1828" width="1125" height="202" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 1689V1929H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="1929" r="8" fill="#195b97" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="1878" width="383" height="102" rx="15" fill="#e5effb" />
+      <circle cx="188" cy="1929" r="24" fill="#195b97" />
+      <text x="188" y="1938" font-size="25" fill="white" font-weight="700" text-anchor="middle">8</text>
+      <text x="228" y="1926" font-size="28" fill="#195b97" font-weight="700" text-anchor="start">让推荐随信息更新</text>
+      <text x="229" y="1959" font-size="21" fill="#195b97" font-weight="400" text-anchor="start">§4.5.1–4.5.2</text>
+      <path d="M532 1929H595 M595 1863V1995" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 1863h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1863" r="4.5" fill="#195b97" />
+      <text x="643" y="1872" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">兴趣从茶文化改为历史建筑后，重新查资料</text>
+      <path d="M595 1907h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1907" r="4.5" fill="#195b97" />
+      <text x="643" y="1916" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">核对原文能否支持新的推荐理由</text>
+      <path d="M595 1951h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1951" r="4.5" fill="#195b97" />
+      <text x="643" y="1960" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">保留其他约束，缺少路线距离就无法判断超限</text>
+      <path d="M595 1995h28" stroke="#195b97" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="1995" r="4.5" fill="#195b97" />
+      <text x="643" y="2004" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">资料换版后重新定位片段，刷新模型输入</text>
+    </g>
+    <g>
+      <rect x="125" y="2046" width="1125" height="290" rx="20" fill="#fff" stroke="#e1e7ef" />
+      <path d="M84 1929V2191H150" stroke="#8da5bb" stroke-width="3" fill="none" />
+      <circle cx="84" cy="2191" r="8" fill="#116c66" stroke="#f7f9fc" stroke-width="3" />
+      <rect x="149" y="2140" width="383" height="102" rx="15" fill="#dff3ef" />
+      <circle cx="188" cy="2191" r="24" fill="#116c66" />
+      <text x="188" y="2200" font-size="25" fill="white" font-weight="700" text-anchor="middle">9</text>
+      <text x="228" y="2188" font-size="28" fill="#116c66" font-weight="700" text-anchor="start">排查与验证</text>
+      <text x="229" y="2221" font-size="21" fill="#116c66" font-weight="400" text-anchor="start">§4.5.3–4.5.4</text>
+      <path d="M532 2191H595 M595 2081V2301" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <path d="M595 2081h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="2081" r="4.5" fill="#116c66" />
+      <text x="643" y="2090" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">逐项追踪必要依据从来源到候选的去向</text>
+      <path d="M595 2125h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="2125" r="4.5" fill="#116c66" />
+      <text x="643" y="2134" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">检查实际输入是否保留条件和当前偏好</text>
+      <path d="M595 2169h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="2169" r="4.5" fill="#116c66" />
+      <text x="643" y="2178" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">逐条对照回答与引文，标出待确认事项</text>
+      <path d="M595 2213h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="2213" r="4.5" fill="#116c66" />
+      <text x="643" y="2222" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">前 5 项命中 3 条相关片段中的 2 条</text>
+      <path d="M595 2257h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="2257" r="4.5" fill="#116c66" />
+      <text x="643" y="2266" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">精确率为 2/5，召回率为 2/3</text>
+      <path d="M595 2301h28" stroke="#116c66" stroke-width="2.5" stroke-opacity="0.62" fill="none" />
+      <circle cx="623" cy="2301" r="4.5" fill="#116c66" />
+      <text x="643" y="2310" font-size="26" fill="#162f47" font-weight="400" text-anchor="start">扩展练习：修改公告截止时间后复测</text>
+    </g>
+  </g>
+</svg>
