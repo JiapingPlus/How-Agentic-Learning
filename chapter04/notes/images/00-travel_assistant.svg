@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1530" viewBox="0 0 1440 1530"><title>travel_assistant 文件协作图</title><defs><marker id="a" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#243b54"/></marker></defs>
+<rect x="12" y="12" width="1416" height="737" rx="16" fill="white" stroke="#316799" stroke-width="2.5" stroke-dasharray="10 8"/>
+<text x="44" y="68" text-anchor="start" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="33" font-weight="700" fill="#316799">01   每次调用模型前 · 核对资料，读取偏好，组装输入</text>
+<rect x="12" y="775" width="1416" height="400" rx="16" fill="white" stroke="#6b459d" stroke-width="2.5" stroke-dasharray="10 8"/>
+<text x="44" y="831" text-anchor="start" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="33" font-weight="700" fill="#6b459d">02   knowledge.py · 跟一次杭州东站的原文回读</text>
+<rect x="12" y="1200" width="1416" height="315" rx="16" fill="white" stroke="#366948" stroke-width="2.5" stroke-dasharray="10 8"/>
+<text x="44" y="1256" text-anchor="start" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="33" font-weight="700" fill="#366948">03   memory_review.py 与 memory.py · 确认步行上限</text>
+<rect x="110" y="100" width="535" height="115" rx="16" fill="#eaf2fb" stroke="#316799" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="377" y="145" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">run.py</text>
+<text x="377" y="188" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#316799">创建历史、状态和组装器</text>
+<rect x="795" y="100" width="535" height="115" rx="16" fill="#eaf2fb" stroke="#316799" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="1062" y="145" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">harness.py  ·  run_agent</text>
+<text x="1062" y="188" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#316799">登记工具，追加本轮用户要求</text>
+<path d="M645 157H795" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<rect x="110" y="275" width="535" height="115" rx="16" fill="#eaf2fb" stroke="#316799" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="377" y="320" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">loop.py  ·  agent_loop</text>
+<text x="377" y="363" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#316799">调用 model(messages)</text>
+<rect x="795" y="275" width="535" height="115" rx="16" fill="#eaf2fb" stroke="#316799" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="1062" y="320" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">harness.py  ·  build_input</text>
+<text x="1062" y="363" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#316799">刷新资料版本，合并有效偏好</text>
+<path d="M645 332H795" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<rect x="110" y="450" width="535" height="115" rx="16" fill="#eaf2fb" stroke="#316799" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="377" y="495" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">context.py  ·  build</text>
+<text x="377" y="538" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#316799">按输入上限选出 view</text>
+<rect x="795" y="450" width="535" height="115" rx="16" fill="#eaf2fb" stroke="#316799" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="1062" y="495" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">model_client.py  ·  complete</text>
+<text x="1062" y="538" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#316799">发送 view 和 tools</text>
+<path d="M645 507H795" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M1062 215v30H377v30" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M1062 390v30H377v30" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<path d="M1062 565V609H720V632" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<rect x="193" y="632" width="1054" height="83" rx="16" fill="#f6f8fa" stroke="#536678" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="720" y="684" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">loop.py   有工具请求就交给 registry.py 执行，否则返回正文</text>
+<path d="M193 673H60V332H110" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="302" y="604" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#316799">工具结果追加到历史，继续下一次调用</text>
+<rect x="110" y="868" width="535" height="115" rx="16" fill="#f6f1fa" stroke="#6b459d" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="377" y="913" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">search_knowledge  →  search</text>
+<text x="377" y="956" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#6b459d">定位文件、版本和字符区间</text>
+<rect x="795" y="868" width="535" height="115" rx="16" fill="#f6f1fa" stroke="#6b459d" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="1062" y="913" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">read_source</text>
+<text x="1062" y="956" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#6b459d">核对版本，按扩大后的范围回读</text>
+<path d="M645 925H795" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="720" y="1050" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#6b459d">下一次调用模型前，refresh_evidence() 再核对一次版本</text>
+<text x="720" y="1122" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="400" fill="#182a41">资料已修改或删除    →    输入副本提示 source_changed    →    需要重新检索</text>
+<rect x="110" y="1295" width="535" height="115" rx="16" fill="#eef7ed" stroke="#366948" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="377" y="1340" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">propose_memory  →  propose</text>
+<text x="377" y="1383" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#366948">引用本轮原话，暂存候选值 5</text>
+<rect x="795" y="1295" width="535" height="115" rx="16" fill="#eef7ed" stroke="#366948" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="1062" y="1340" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#182a41">用户确认  →  accept  →  confirm</text>
+<text x="1062" y="1383" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#366948">检查预期版本，写入 SQLite</text>
+<path d="M645 1352H795" fill="none" stroke="#243b54" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="720" y="1474" text-anchor="middle" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="29" font-weight="400" fill="#366948">/new 后再次提问，build_with_memory() 按用户和行程读出 5。</text></svg>
